@@ -18,6 +18,8 @@
 * `HTTP/1.1 206 Partial Content` — смотрим количество записей в заголовке `Content-Range:`
 * `HTTP/1.1 404 Not Found` — записей нет
 
+***
+
 `POST /recipes` — создание рецепта
 ### input:
 ```json
