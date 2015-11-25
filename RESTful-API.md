@@ -2,4 +2,6 @@
 
 ## Ресурсы
 
-* Рецепты
+* [Рецепты](https://github.com/jokerinteractive/igoreat/wiki/-recipes)
+
+## Коды ответа сервера
