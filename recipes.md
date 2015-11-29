@@ -6,7 +6,18 @@
 [
   {
     "id": "<integer>",
+    "alias": "<string>",
     "title": "<string>",
+    "image": "<string>",
+    "images": [
+      {
+        "url": "<string>",
+        "alt": "<string>"
+      },
+      {
+        "...": "..."
+      }
+    ]
     "time": "<integer>"
   },
   {
@@ -25,7 +36,18 @@
 ```json
 [
   {
-    "title": "<integer>",
+    "alias": "<string>",
+    "title*": "<string>",
+    "image": "<string>?",
+    "images": [
+      {
+        "url": "<string>",
+        "alt": "<string>"
+      },
+      {
+        "...": "..."
+      }
+    ]
     "time": "<integer>"
   }
 ]
