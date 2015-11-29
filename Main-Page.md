@@ -6,13 +6,13 @@
 [ {
     "recipes" : [
       {
-        "id": "<integer>",
+        "recipe_id": "<integer>",
         "title": "<string>",
         "description": "<string>",
         "time": "<integer>",
         "indegrients": [
           {
-            "id": "<integer>",
+            "ingredient_id": "<integer>",
             "title": "<string>"
           },
           {
@@ -28,7 +28,7 @@
     ],
     "categories": [
       {
-        "id": "<integer>",
+        "category_id": "<integer>",
         "title": "<string>",
         "image": "<string>"
       },
@@ -38,6 +38,7 @@
     ],
     "feedbacks": [
       {
+        "feedback_id": "<integer>",
         "name": "<string>",
         "review": "<string>",
         "date": "<integer>",
