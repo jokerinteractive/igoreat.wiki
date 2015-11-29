@@ -5,7 +5,7 @@
 ```json
 [
   {
-    "id": "<integer>",
+    "recipe_id": "<integer>",
     "alias": "<string>",
     "title": "<string>",
     "image": "<string>",
