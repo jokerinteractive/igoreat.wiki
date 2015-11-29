@@ -1,40 +1,53 @@
 # Ресурс «Главная страница»
 
-`GET .` — вывод списка популярных рецептов, популярных категорий и отзывов (массив json объектов)
+`GET /` — вывод списка популярных рецептов, популярных категорий и отзывов (массив json объектов)
 ### output
 ```json
-[
-  {
-    "id": "<integer>",
-    "title": "<string>",
-    "description": "<string>",
-    "time": "<integer>",
-    "indegrients": "<integer>",
-    "recommend": "<integer>",
-    "image": "<string>"
-  },
-  {
-    "...": "..."
-  },
-  {
-    "href": "<integer>",
-    "title": "<string>",
-    "image": "<string>"
-  },
-  {
-    "...": "..."
-  },
-  {
-    "name": "<string>",
-    "review": "<string>",
-    "date_day": "<integer>",
-    "date_mounth": "<string>",
-    "date_year": "<integer>",
-    "avatar": "<string>"
-  },
-  {
-    "...": "..."
-  },
+[ {
+    "recipes" : [
+      {
+        "id": "<integer>",
+        "title": "<string>",
+        "description": "<string>",
+        "time": "<integer>",
+        "indegrients": [
+          {
+            "id": "<integer>",
+            "title": "<string>"
+          },
+          {
+            "...": "..."
+          },
+        ],
+        "recommend(?)": "<integer>",
+        "image": "<string>"
+      },
+      {
+        "...": "..."
+      }
+    ],
+    "categories": [
+      {
+        "id": "<integer>",
+        "title": "<string>",
+        "image": "<string>"
+      },
+      {
+        "...": "..."
+      }
+    ],
+    "feedbacks": [
+      {
+        "name": "<string>",
+        "review": "<string>",
+        "date": "<integer>",
+        "image": "<string>"
+      },
+      {
+        "...": "..."
+      }
+    ]
+  }
 ]
 ```
 * Первые объекты - Рецепты, Вторые - категории, Третьи - отзывы
