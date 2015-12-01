@@ -24,7 +24,7 @@
 
 ***
 
-`POST /recipes/<recipe_id>/step` — создание рецепта
+`POST /recipes/<recipe_id>/step` — создание шага
 ### input:
 ```json
 [
@@ -42,7 +42,7 @@
 
 ***
 
-`DELETE /recipes/<recipe_id>/step` — создание рецепта
+`DELETE /recipes/<recipe_id>/step` — удаление шага
 ### input:
 ```json
 [
@@ -56,7 +56,7 @@
 
 ***
 
-`PATCH /recipes/<recipe_id>/step` — создание рецепта
+`PATCH /recipes/<recipe_id>/step` — правка шага
 ### input:
 ```json
 [
